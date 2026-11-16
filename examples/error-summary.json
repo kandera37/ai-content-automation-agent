@@ -1,0 +1,12 @@
+[
+  {
+    "post_id": 5,
+    "error_type": "http_error",
+    "http_status": 503
+  },
+  {
+    "post_id": 6,
+    "error_type": "invalid_model_result",
+    "http_status": 200
+  }
+]

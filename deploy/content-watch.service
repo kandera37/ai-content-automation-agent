@@ -1,0 +1,22 @@
+[Unit]
+Description=AI Content Agent Watcher
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=content-agent
+WorkingDirectory=/opt/ai-content-agent
+EnvironmentFile=/etc/ai-content-agent.env
+ExecStart=/opt/ai-content-agent/.venv/bin/python -u main.py watch
+Restart=always
+RestartSec=5
+UMask=0077
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/ai-content-agent
+
+[Install]
+WantedBy=multi-user.target

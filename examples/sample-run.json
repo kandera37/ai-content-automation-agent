@@ -1,0 +1,21 @@
+{
+  "mode": "synthetic_demo",
+  "llm_adapter": "fixture (not a live model)",
+  "network_calls": 0,
+  "posts": 8,
+  "inserted_this_run": 8,
+  "identity_duplicates": 1,
+  "analyses": 5,
+  "errors": 2,
+  "statuses": {
+    "analyzed": 5,
+    "error": 2,
+    "outdated": 1
+  },
+  "fixture_http_calls_this_run": 6,
+  "max_parallel_fixture_calls": 3,
+  "claimed_this_run": 7,
+  "worker_paused": true,
+  "integrity": "ok",
+  "elapsed_seconds": 0.563
+}

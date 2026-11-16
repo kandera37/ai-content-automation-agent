@@ -1,0 +1,14 @@
+[
+  ".env.example", ".gitattributes", ".gitignore", ".github/workflows/tests.yml",
+  "README.md", "NOTICE.md", "SECURITY.md", "publication_manifest.json",
+  "requirements.txt", "requirements-dev.txt", "pytest.ini",
+  "main.py", "analyzer.py", "bot.py", "worker.py", "db.py", "memory.py",
+  "writer.py", "telegram_watcher.py", "time_utils.py", "config.py", "safety.py", "ingest.py", "demo.py",
+  "tests/conftest.py", "tests/test_validation.py", "tests/test_pipeline.py", "tests/test_safety.py", "tests/test_bot_reads.py",
+  "scripts/check_public_tree.py", "scripts/build_assets.py",
+  "docs/AUDIT.md", "docs/VALIDATION.md", "docs/DEPLOYMENT.md",
+  "docs/images/cover.png", "docs/images/cover-wide.png", "docs/images/architecture.png", "docs/images/report.jpg",
+  "examples/synthetic-input.json", "examples/llm-fixtures.json", "examples/report.html",
+  "examples/sample-run.json", "examples/outbox.json", "examples/error-summary.json",
+  "deploy/content-watch.service", "deploy/content-worker.service", "deploy/content-bot.service"
+]

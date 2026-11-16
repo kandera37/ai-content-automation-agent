@@ -1,0 +1,7 @@
+aiosqlite==0.22.1
+Pillow==10.4.0
+python-dotenv==1.2.2
+python-telegram-bot[job-queue]==22.7
+requests==2.33.1
+Telethon==1.42.0
+tzdata==2026.4
