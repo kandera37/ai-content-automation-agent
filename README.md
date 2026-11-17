@@ -133,5 +133,5 @@ CI запускает тесты на Ubuntu и Windows с Python 3.12 без se
 
 Публичная производная сохраняет ядро существующего приложения; это не выгрузка сервера. Конфигурации, базы, сессии, реальные материалы, источники и старая история не опубликованы. [Политика безопасности](SECURITY.md) · [Аудит](docs/AUDIT.md).
 
-Собственный проект Семёна Малькевича. [GitHub](https://github.com/kandera37) · [Портфолио](https://www.fl.ru/users/semenmalckivich/portfolio/).
+Собственный проект Семёна Малькевича. [GitHub](https://github.com/kandera37) · [Карточка проекта на FL.ru](https://www.fl.ru/user/semenmalckivich/portfolio/8116960/) · [Портфолио](https://www.fl.ru/users/semenmalckivich/portfolio/).
 Открытая лицензия автоматически не назначена; условия дальнейшего использования согласуются с автором.
