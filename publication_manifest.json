@@ -6,8 +6,9 @@
   "writer.py", "telegram_watcher.py", "time_utils.py", "config.py", "safety.py", "ingest.py", "demo.py",
   "tests/conftest.py", "tests/test_validation.py", "tests/test_pipeline.py", "tests/test_safety.py", "tests/test_bot_reads.py",
   "scripts/check_public_tree.py", "scripts/build_assets.py",
-  "docs/AUDIT.md", "docs/VALIDATION.md", "docs/DEPLOYMENT.md",
+  "docs/AUDIT.md", "docs/VALIDATION.md", "docs/DEPLOYMENT.md", "docs/n8n-campaign-demo.md",
   "docs/images/cover.png", "docs/images/cover-wide.png", "docs/images/architecture.png", "docs/images/report.jpg",
+  "docs/images/n8n-campaign-workflow.png",
   "examples/synthetic-input.json", "examples/llm-fixtures.json", "examples/report.html",
   "examples/sample-run.json", "examples/outbox.json", "examples/error-summary.json",
   "deploy/content-watch.service", "deploy/content-worker.service", "deploy/content-bot.service"

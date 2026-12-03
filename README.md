@@ -1,5 +1,15 @@
 # AI Content Automation Agent
 
+## English overview
+
+I built this Python tool to help an editor turn incoming Telegram or JSONL items into structured briefs. It automates the manual transfer and initial sorting of incoming material.
+
+My work on the project covers input deduplication, a SQLite processing queue, LLM output validation, and error handling. A reviewer can inspect the resulting briefs and failures separately.
+
+The reproducible demo processed 8 unique synthetic items using fixture responses. It saved 5 results, recorded 2 failures, and skipped 1 expired item. Replaying the same input added zero records and made zero new calls to the fixture adapter. Editor time savings have not been measured.
+
+See the [sample report](examples/report.html) and [run summary](examples/sample-run.json). The [n8n campaign workflow](docs/n8n-campaign-demo.md) is a separate practice project focused on webhooks and recovery.
+
 **ИИ-агент автоматического сбора и обработки контента:** принимает записи, ведёт очередь в SQLite, оценивает материалы через совместимый LLM API и передаёт структурированный результат редактору.
 
 ![AI Content Automation Agent](docs/images/cover-wide.png)
